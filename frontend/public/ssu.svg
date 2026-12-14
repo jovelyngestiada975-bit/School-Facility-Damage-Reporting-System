@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="58" fill="#fff" stroke="#b9a45c" stroke-width="4"/>
+  <circle cx="60" cy="60" r="51" fill="#841a20"/>
+  <circle cx="60" cy="60" r="43" fill="#fff"/>
+  <path d="M60 24l7 18 19-3-11 15 15 12-19 3 1 19-12-11-12 11 1-19-19-3 15-12-11-15 19 3z" fill="#b9a45c"/>
+  <circle cx="60" cy="60" r="19" fill="#fff" stroke="#841a20" stroke-width="3"/>
+  <path d="M48 66c5-18 19-25 25-22-2 10-7 16-16 22 8-2 14-1 20 3-10 7-21 6-29-3z" fill="#841a20"/>
+  <text x="60" y="108" text-anchor="middle" font-family="Arial" font-size="8" font-weight="700" fill="#841a20">SORO STATE</text>
+</svg>
